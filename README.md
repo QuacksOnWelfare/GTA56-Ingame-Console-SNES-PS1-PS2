@@ -73,3 +73,7 @@ See the build scripts and notes inside:
 
 Built on top of open-source work from the PS5 homebrew community, PS5 Payload SDK, libretro, PCSX2, PS5SX2, and PS6SX2.  
 **No ROMs, ISOs, BIOS files, or copyrighted game assets are included in this repository.**
+
+https://www.youtube.com/watch?v=jvLUnqbhpHQ
+
+https://discord.com/invite/4gRcYtTQ5c
